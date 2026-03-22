@@ -1,0 +1,7 @@
+{
+  "name": "Badmus Construction Company",
+  "description": "Integrated Construction and Engineering Solutions - Professional Construction Services",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
